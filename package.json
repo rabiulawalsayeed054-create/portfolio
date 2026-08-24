@@ -1,0 +1,8 @@
+{
+  "name": "bd-revitengineer-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "publish": "git add -A && git commit -m \"Update site content\" && git push"
+  }
+}
